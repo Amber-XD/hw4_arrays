@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Прямокутник</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <script src="../JS/index.js" defer></script>
+</head>
+<body>
+
+<h2>Створення прямокутника</h2>
+
+<div class="block">
+    <input type="number" id="x1" placeholder="x1">
+    <input type="number" id="y1" placeholder="y1">
+    <input type="number" id="x2" placeholder="x2">
+    <input type="number" id="y2" placeholder="y2">
+
+    <button onclick="createRectangle()">Створити прямокутник</button>
+</div>
+
+<div class="block">
+    <button onclick="showWidth()">Показати ширину</button>
+    <button onclick="showHeight()">Показати висоту</button>
+    <button onclick="showArea()">Показати площу</button>
+    <button onclick="showPerimeter()">Показати периметр</button>
+</div>
+
+<div class="block">
+    <input type="number" id="newWidth" placeholder="Нова ширина">
+    <button onclick="changeWidth()">Змінити ширину</button>
+</div>
+
+<div class="block">
+    <input type="number" id="newHeight" placeholder="Нова висота">
+    <button onclick="changeHeight()">Змінити висоту</button>
+</div>
+
+<div class="block">
+    <input type="number" id="width2" placeholder="Ширина">
+    <input type="number" id="height2" placeholder="Висота">
+    <button onclick="changeBoth()">Змінити ширину та висоту</button>
+</div>
+
+<div class="block">
+    <input type="number" id="dx" placeholder="Зсув X">
+    <button onclick="moveX()">Змістити по X</button>
+</div>
+
+<div class="block">
+    <input type="number" id="dy" placeholder="Зсув Y">
+    <button onclick="moveY()">Змістити по Y</button>
+</div>
+
+<div class="block">
+    <input type="number" id="dx2" placeholder="Зсув X">
+    <input type="number" id="dy2" placeholder="Зсув Y">
+    <button onclick="moveBoth()">Змістити по X та Y</button>
+</div>
+
+<div class="block">
+    <input type="number" id="pointX" placeholder="Точка X">
+    <input type="number" id="pointY" placeholder="Точка Y">
+    <button onclick="checkPoint()">Перевірити точку</button>
+</div>
+
+<p id="result"></p>
+
+</body>
+</html>
